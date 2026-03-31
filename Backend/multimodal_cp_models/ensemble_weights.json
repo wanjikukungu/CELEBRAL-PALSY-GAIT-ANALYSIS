@@ -1,0 +1,23 @@
+{
+  "brain_val_acc": 0.6568836569786072,
+  "body_val_acc": 0.4543429911136627,
+  "video_val_acc": 0.75,
+  "brain_classes": [
+    "Mild_CP",
+    "Moderate_CP",
+    "Normal",
+    "Severe_CP"
+  ],
+  "body_classes": [
+    "Mild_CP",
+    "Moderate_CP",
+    "Normal",
+    "Severe_CP"
+  ],
+  "video_classes": [
+    "Mild_CP",
+    "Moderate_CP",
+    "Normal",
+    "Severe_CP"
+  ]
+}
